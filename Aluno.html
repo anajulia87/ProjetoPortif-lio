@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Aluno.css">
+</head>
+<body>
+    <header>
+        <nav class="nav-menu">
+            <ul class="lista-menu">
+              <li><a href="turma.html">Cadastro de Turmas</a></li>
+              <li><a href="Aluno.html">Cadastro de Alunos</a></li>
+              <li><a href="projeto.html">Cadastro de Projetos</a></li>
+              <li><a href="ListTurma.html">Listagem de Turmas</a></li>
+              <li><a href="ListAlu.html">Listagem de Alunos</a></li>
+              <li><a href="ListProj.html">Listagem de Projetos</a></li>
+              <li><a href="Portfolio.html">Portfolio</a></li>
+            </ul>
+          </nav>
+        </header>
+
+        <main>
+        <h2>Cadastro de Alunos</h2>
+
+
+        <form id="formAluno">
+            <p>
+                <label for="id">Id do aluno</label>
+                <input type="number" id="id" name="id" placeholder="000" required>
+            </p>
+
+            <p>
+                <label for="name">Nome</label>
+                <input type="text" id="nome" name="nome" placeholder="Maria" required>
+            </p>
+
+            <p>
+                <label for="Turma">Turma</label>
+                <input type="text" id="turma" name="turma" placeholder="1DTM" required>
+            </p>
+
+            <p>
+                <label for="Turmaid">TurmaId</label>
+                <input type="number" id="turmaid" name="turmaid" placeholder="000">
+            </p>
+
+            <p>
+                <label for="quemevc">Quem é você?</label>
+                <input type="text" id="Quem" name="quemevc" placeholder="Descrição de você">
+            </p>
+
+             <p>
+                <label for="area">Áreas de atuação</label>
+                <input type="text" id="area" name="area" placeholder="Back-end">
+            </p>
+
+             <p>
+                <label for="tecnologias">Tecnologias</label>
+                <input type="text" id="tecnologias" name="tecnologias" placeholder="Linguagens">
+            </p>
+
+             <p>
+                <label for="habilidades">Habilidades</label>
+                <input type="text" id="habilidades" name="habilidades" placeholder="habilidades">
+            </p>
+
+             <p>
+                <label for="ferramentas">Ferramentas</label>
+                <input type="text" id="ferramentas" name="ferramentas" placeholder="ferramentas">
+            </p>
+
+            <button type="submit">Cadastrar Aluno</button>
+        </form>
+
+    </main>
+</body>
+</html>
